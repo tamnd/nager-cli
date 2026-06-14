@@ -1,0 +1,10 @@
+title       = "nager"
+baseURL     = "https://nager-cli.tamnd.com/"
+description = "A command line for nager."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/nager-cli"
